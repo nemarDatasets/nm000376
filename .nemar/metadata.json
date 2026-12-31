@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG from 9 adults during a memory-guided actions experiment (preprocessed epochs, Moraresku et al.)",
-  "description": "Preprocessed stereo-EEG epochs from nine patients with drug-resistant epilepsy performing a delayed memory-guided action task at the Motol Epilepsy Center in Prague. The derivative dataset contains bipolar-referenced, notch-filtered and downsampled epochs time-locked to encoding onset, with trial information, channel rejection labels and MNI electrode coordinates. It supports investigation of interactions between dorsal and ventral visual streams and the hippocampus during working memory and action.",
-  "methods_description": "Stereo-EEG was recorded with semi-rigid depth electrodes (DIXI Medical) using Quantum NeuroWorks amplifiers at 2048 Hz. The data were downsampled to 512 Hz, notch filtered at 50 Hz and harmonics, and bipolar referenced, with faulty and seizure-onset contacts removed. Data were epoched from -2 to 7.898 s around encoding onset. Patients performed a delayed memory-guided reaching task with a joystick, presented via PsychoPy. Contact positions were localized from CT co-registered to MRI and normalized to MNI space with SPM12.",
+  "description": "Stereo-EEG recordings from nine patients with drug-resistant epilepsy performing a delayed memory-guided action task at the Motol Epilepsy Center in Prague. This BIDS derivative re-packages, without further processing, the authors' preprocessed epochs: bipolar-referenced, notch-filtered and downsampled to 512 Hz, and epoched around encoding onset. It supports investigation of dorsal and ventral visual stream interactions, including the inferior parietal lobule, ventral temporal cortex and hippocampus, during working memory and action.",
+  "methods_description": "Semi-rigid depth electrodes (DIXI Medical) were implanted for clinical pre-surgical evaluation, and signals were recorded with Quantum NeuroWorks amplifiers at 2048 Hz. Patients performed a delayed memory-guided reaching task with a joystick, presented in PsychoPy3, with TTL synchronisation. Data were downsampled to 512 Hz, notch-filtered at 50 Hz and harmonics, and bipolar-referenced. Contacts in the seizure onset zone or faulty contacts were removed, and the data were epoched from -2 to 7.898 s around encoding onset. Contact positions were obtained from post-implantation CT co-registered to MRI and normalised to MNI space with SPM12.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -47,9 +47,7 @@
       "term": "memory-guided action"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "dorsal and ventral visual streams"
     },
     {
       "term": "Hippocampus",
@@ -57,7 +55,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
-      "term": "visual streams"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -111,8 +111,9 @@
       "award_number": "GAUK 248122 and 272221"
     },
     {
-      "funder_name": "ERDF-Project Brain Dynamics",
-      "award_number": "CZ.02.01.01/00/22_008/0004643"
+      "funder_name": "ERDF",
+      "award_number": "CZ.02.01.01/00/22_008/0004643",
+      "award_title": "Project Brain Dynamics"
     },
     {
       "funder_name": "Ministry of Health of the Czech Republic",
@@ -135,8 +136,7 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "87d05a491e5a4c13e79dd8e797d52e02444d8afb99fb925e8856630dc5558f1e"
+  "source_hash": "f759bddf9cdb5d15a446da77c7e238536aa93123aa9536225f0567bab302fad5"
 }
